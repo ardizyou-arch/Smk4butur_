@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK 4 Buton Utara</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#004aad;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#022f6b;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .hero{
+            background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+            background-size:cover;
+            background-position:center;
+            height:350px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:45px;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:30px;
+            color:#004aad;
+        }
+
+        .jurusan{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#004aad;
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#022f6b;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:40px;
+        }
+
+        .about{
+            text-align:center;
+            line-height:1.8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SMK Negeri 4 Buton Utara</h1>
+        <p>Sekolah Kejuruan Unggul dan Berprestasi</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#jurusan">Jurusan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>Selamat Datang</h1>
+            <p>Website Resmi SMK Negeri 4 Buton Utara</p>
+        </div>
+    </section>
+
+    <section class="container" id="tentang">
+        <h2 class="section-title">Tentang Sekolah</h2>
+
+        <div class="about">
+            <p>
+                SMK Negeri 4 Buton Utara merupakan sekolah kejuruan
+                yang berada di Kabupaten Buton Utara, Sulawesi Tenggara.
+                Sekolah ini memiliki beberapa program keahlian unggulan
+                yang siap mencetak lulusan berkualitas dan siap kerja.
+            </p>
+        </div>
+    </section>
+
+    <section class="container" id="jurusan">
+        <h2 class="section-title">Program Jurusan</h2>
+
+        <div class="jurusan">
+
+            <div class="card">
+                <h3>TKJ</h3>
+                <p>
+                    Teknik Komputer dan Jaringan mempelajari
+                    komputer, jaringan internet, server,
+                    dan teknologi informasi.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Teknik Listrik</h3>
+                <p>
+                    Jurusan teknik listrik mempelajari instalasi listrik,
+                    kelistrikan industri, dan perawatan mesin listrik.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>TKP</h3>
+                <p>
+                    Teknik Konstruksi dan Properti mempelajari
+                    bangunan, desain konstruksi,
+                    dan teknik properti.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Akuntansi</h3>
+                <p>
+                    Jurusan akuntansi mempelajari pembukuan,
+                    laporan keuangan, perpajakan,
+                    dan administrasi bisnis.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container" id="kontak">
+        <h2 class="section-title">Kontak</h2>
+
+        <div class="about">
+            <p>Email: smkn1kulisusu@gmail.com</p>
+            <p>Alamat: Jl. H. Ben No.1 Laea, Buton Utara</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 SMK Negeri 4 Buton Utara</p>
+    </footer>
+
+</body>
+</html>
